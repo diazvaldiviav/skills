@@ -1,5 +1,5 @@
 ---
-name: clean-architecture-layering
+name: flutter-clean-architecture-layering
 description: >
   Defines the layered (data / domain / presentation) architecture for scalable
   Flutter apps and the dependency rules between layers: where repositories,

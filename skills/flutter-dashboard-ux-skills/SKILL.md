@@ -1,5 +1,5 @@
 ---
-name: dashboard-ux-skills
+name: flutter-dashboard-ux-skills
 description: >
   Canonical reference for scalable, production-grade dashboard and productivity-workspace UX in Flutter —
   information architecture, layout shells, KPI/metric card systems, data density, filtering, responsive

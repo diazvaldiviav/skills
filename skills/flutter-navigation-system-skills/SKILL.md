@@ -1,5 +1,5 @@
 ---
-name: navigation-system-skills
+name: flutter-navigation-system-skills
 description: >
   Canonical reference for designing scalable, application-wide navigation
   architecture in production-grade Flutter apps. Use whenever the user is

@@ -1,5 +1,5 @@
 ---
-name: responsive-layout-skills
+name: flutter-responsive-layout-skills
 description: >
   Canonical reference for designing the responsive / adaptive layout architecture in scalable
   Flutter applications across mobile, tablet, desktop, and web. Use this skill when building,

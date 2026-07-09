@@ -1,5 +1,5 @@
 ---
-name: repository-pattern-skills
+name: flutter-repository-pattern-skills
 description: >
   Canonical reference for designing the data-access / repository layer in scalable Flutter
   applications. Use this skill when building, reviewing, or refactoring how a Flutter app

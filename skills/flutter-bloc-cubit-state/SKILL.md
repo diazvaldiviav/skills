@@ -1,5 +1,5 @@
 ---
-name: bloc-cubit-state
+name: flutter-bloc-cubit-state
 description: >
   Defines the production-grade Bloc/Cubit state-management layer for scalable
   Flutter apps: how to choose Cubit vs Bloc, model immutable typed state

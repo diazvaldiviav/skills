@@ -1,5 +1,5 @@
 ---
-name: typed-local-persistence-skills
+name: flutter-typed-local-persistence-skills
 description: >
   Canonical reference for designing the local persistence / offline-storage layer in scalable
   Flutter applications. Use this skill when building, reviewing, or refactoring how a Flutter app

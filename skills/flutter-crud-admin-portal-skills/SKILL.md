@@ -1,5 +1,5 @@
 ---
-name: crud-admin-portal-skills
+name: flutter-crud-admin-portal-skills
 description: >
   Canonical reference for building scalable, production-grade Flutter admin
   portals, SaaS dashboards, and business CRUD systems. Use when the user is

@@ -1,5 +1,5 @@
 ---
-name: feature-first-architecture
+name: flutter-feature-first-architecture
 description: >
   Defines the scalable feature-first folder skeleton for Flutter applications:
   a `lib/features/<feature>/` tree where each feature self-contains its

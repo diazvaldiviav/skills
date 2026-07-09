@@ -1,5 +1,5 @@
 ---
-name: state-handling-ux-skills
+name: flutter-state-handling-ux-skills
 description: >
   Canonical reference for production-grade asynchronous UI state handling in
   Flutter apps. Use whenever the user is designing or implementing how the UI

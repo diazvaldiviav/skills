@@ -1,5 +1,5 @@
 ---
-name: theme-system-skills
+name: flutter-theme-system-skills
 description: >
   Canonical reference for designing the theme / design-system layer in scalable Flutter
   applications. Use this skill when building, reviewing, or refactoring how a Flutter app handles

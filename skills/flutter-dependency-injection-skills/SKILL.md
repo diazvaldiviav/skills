@@ -1,5 +1,5 @@
 ---
-name: dependency-injection-skills
+name: flutter-dependency-injection-skills
 description: >
   Canonical reference for scalable, production-grade dependency injection in Flutter apps.
   Use this skill when designing, reviewing, refactoring, or scaling dependency wiring in a Flutter

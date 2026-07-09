@@ -1,5 +1,5 @@
 ---
-name: riverpod-scalable-state-skills
+name: flutter-riverpod-scalable-state-skills
 description: >
   Canonical reference for production-grade, scalable Riverpod state-management
   architecture in Flutter. Use whenever the user is structuring or reviewing

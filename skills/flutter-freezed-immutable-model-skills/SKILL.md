@@ -1,5 +1,5 @@
 ---
-name: freezed-immutable-model-skills
+name: flutter-freezed-immutable-model-skills
 description: >
   Canonical reference for scalable, production-grade immutable data modeling in Flutter using Freezed,
   json_serializable, and build_runner. Use this skill when designing, reviewing, or refactoring immutable
