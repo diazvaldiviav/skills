@@ -17,14 +17,19 @@ This repository contains skills that demonstrate what's possible with Claude's s
 
 Each skill is self-contained in its own folder with a `SKILL.md` file containing the instructions and metadata that Claude uses. Browse through these skills to get inspiration for your own skills or to understand different patterns and approaches.
 
-Many skills in this repo are open source (Apache 2.0). We've also included the document creation & editing skills that power [Claude's document capabilities](https://www.anthropic.com/news/create-files) under the hood in the [`skills/docx`](./skills/docx), [`skills/pdf`](./skills/pdf), [`skills/pptx`](./skills/pptx), and [`skills/xlsx`](./skills/xlsx) subfolders. These are source-available, not open source, but we wanted to share these with developers as a reference for more complex skills that are actively used in a production AI application.
+This is a fork of [anthropics/skills](https://github.com/anthropics/skills). It keeps Anthropic's Apache 2.0 example skills and adds sixteen of my own, also Apache 2.0:
+
+- **Flutter architecture** (14 skills, prefixed `flutter-`): feature-first structure, clean architecture layering, Bloc/Cubit and Riverpod state, repository and dependency injection patterns, Freezed immutable models, navigation, theming, responsive layout, typed local persistence, and dashboard / admin-portal UX.
+- **Engineering roles** (2 skills): `scrum-master-planner` turns ideas, PRDs, or existing repositories into executable sprint plans with file-anchored tasks. `dotnet-software-architect` designs, structures, and reviews C#/.NET solutions.
+
+Anthropic's document skills (`docx`, `pdf`, `pptx`, `xlsx`) are **not** included here. They are source-available rather than open source, so they are not redistributed from this fork — get them from [the upstream repository](https://github.com/anthropics/skills).
 
 ## Disclaimer
 
 **These skills are provided for demonstration and educational purposes only.** While some of these capabilities may be available in Claude, the implementations and behaviors you receive from Claude may differ from what is shown in these skills. These skills are meant to illustrate patterns and possibilities. Always test skills thoroughly in your own environment before relying on them for critical tasks.
 
 # Skill Sets
-- [./skills](./skills): Skill examples for Creative & Design, Development & Technical, Enterprise & Communication, and Document Skills
+- [./skills](./skills): Skill examples for Creative & Design, Development & Technical, and Enterprise & Communication, plus the Flutter architecture and engineering role skills
 - [./spec](./spec): The Agent Skills specification
 - [./template](./template): Skill template
 
@@ -33,22 +38,23 @@ Many skills in this repo are open source (Apache 2.0). We've also included the d
 ## Claude Code
 You can register this repository as a Claude Code Plugin marketplace by running the following command in Claude Code:
 ```
-/plugin marketplace add anthropics/skills
+/plugin marketplace add diazvaldiviav/skills
 ```
 
 Then, to install a specific set of skills:
 1. Select `Browse and install plugins`
-2. Select `anthropic-agent-skills`
-3. Select `document-skills` or `example-skills`
+2. Select `diazvaldiviav-skills`
+3. Select the plugin you want
 4. Select `Install now`
 
-Alternatively, directly install either Plugin via:
+Alternatively, directly install a Plugin via:
 ```
-/plugin install document-skills@anthropic-agent-skills
-/plugin install example-skills@anthropic-agent-skills
+/plugin install flutter-architecture-skills@diazvaldiviav-skills
+/plugin install engineering-role-skills@diazvaldiviav-skills
+/plugin install example-skills@diazvaldiviav-skills
 ```
 
-After installing the plugin, you can use the skill by just mentioning it. For instance, if you install the `document-skills` plugin from the marketplace, you can ask Claude Code to do something like: "Use the PDF skill to extract the form fields from `path/to/some-file.pdf`"
+After installing the plugin, you can use the skill by just mentioning it. For instance, if you install the `engineering-role-skills` plugin, you can ask Claude Code to do something like: "Design the solution structure for a .NET invoicing system."
 
 ## Claude.ai
 
