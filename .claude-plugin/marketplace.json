@@ -1,11 +1,11 @@
 {
-  "name": "anthropic-agent-skills",
+  "name": "diazvaldiviav-skills",
   "owner": {
-    "name": "Keith Lazuka",
-    "email": "klazuka@anthropic.com"
+    "name": "Victor Diaz Valdivia",
+    "email": "100614967+diazvaldiviav@users.noreply.github.com"
   },
   "metadata": {
-    "description": "Anthropic example skills",
+    "description": "Flutter architecture and engineering role skills, plus Anthropic's example skills",
     "version": "1.0.0"
   },
   "plugins": [
