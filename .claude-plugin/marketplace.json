@@ -50,6 +50,38 @@
       "skills": [
         "./skills/claude-api"
       ]
+    },
+    {
+      "name": "flutter-architecture-skills",
+      "description": "Collection of Flutter architecture skills covering feature-first structure, clean architecture layering, Bloc/Cubit and Riverpod state management, repository and dependency injection patterns, immutable models, navigation, theming, responsive layout, local persistence, and dashboard/admin-portal UX",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/bloc-cubit-state",
+        "./skills/clean-architecture-layering",
+        "./skills/crud-admin-portal-skills",
+        "./skills/dashboard-ux-skills",
+        "./skills/dependency-injection-skills",
+        "./skills/feature-first-architecture",
+        "./skills/freezed-immutable-model-skills",
+        "./skills/navigation-system-skills",
+        "./skills/repository-pattern-skills",
+        "./skills/responsive-layout-skills",
+        "./skills/riverpod-scalable-state-skills",
+        "./skills/state-handling-ux-skills",
+        "./skills/theme-system-skills",
+        "./skills/typed-local-persistence-skills"
+      ]
+    },
+    {
+      "name": "engineering-role-skills",
+      "description": "Collection of senior engineering role skills: a Scrum Master that turns ideas, PRDs, or repositories into executable sprint plans with file-anchored tasks, and a .NET software architect for designing, structuring, and reviewing C#/.NET solutions",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/scrum-master-planner",
+        "./skills/dotnet-software-architect"
+      ]
     }
   ]
 }
